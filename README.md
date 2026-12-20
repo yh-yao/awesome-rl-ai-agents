@@ -322,6 +322,7 @@ As agents scale, **cost, latency, and efficiency** become critical. These works 
 | SSRL | Internal | Qwen2.5-1.5B/3B/7B/14B/32B/72B-Instruct, Llama-3.2-1B/8B-Instruct | [Paper](https://arxiv.org/abs/2508.10874) | [Code](https://github.com/TsinghuaC3I/SSRL) |
 | OpenAI Deep Research | External | OpenAI Models | [Blog](https://openai.com/index/introducing-deep-research/) | [Website](https://chatgpt.com/) |
 | Perplexity DeepResearch | External | - | [Blog](https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research) | [Website](https://www.perplexity.ai/) |
+| [ReMynd](https://remyndai.com) | Productivity | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) | - |
 
 ---
 
